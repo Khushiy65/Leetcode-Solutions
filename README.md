@@ -45,6 +45,7 @@ My daily Leetcode problem solutions in C++.
 | [0169-majority-element](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/0560-subarray-sum-equals-k) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/2094-finding-3-digit-even-numbers) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
 ## Two Pointers
@@ -86,6 +87,7 @@ My daily Leetcode problem solutions in C++.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/0169-majority-element) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [3848-check-digitorial-permutation](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/3848-check-digitorial-permutation) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -155,6 +157,7 @@ My daily Leetcode problem solutions in C++.
 | [1021-remove-outermost-parentheses](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1768-merge-strings-alternately](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/1768-merge-strings-alternately) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/2264-largest-3-same-digit-number-in-string) |
 ## Greedy
