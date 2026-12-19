@@ -27,6 +27,7 @@ My daily Leetcode problem solutions in C++.
 | [0283-move-zeroes](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/0493-reverse-pairs) |
+| [0560-subarray-sum-equals-k](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/0724-find-pivot-index) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/2094-finding-3-digit-even-numbers) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/2108-find-first-palindromic-string-in-the-array) |
@@ -43,6 +44,7 @@ My daily Leetcode problem solutions in C++.
 | [0073-set-matrix-zeroes](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/0268-missing-number) |
+| [0560-subarray-sum-equals-k](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/2094-finding-3-digit-even-numbers) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/3483-unique-3-digit-even-numbers) |
 ## Two Pointers
@@ -185,6 +187,7 @@ My daily Leetcode problem solutions in C++.
 ## Prefix Sum
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Khushiy65/Leetcode-Solutions/tree/master/0724-find-pivot-index) |
 ## Binary Indexed Tree
 |  |
